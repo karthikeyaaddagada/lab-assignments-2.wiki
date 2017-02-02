@@ -1,3 +1,6 @@
 Welcome to the lab-assignments-2 wiki!
 
-This is my login page
+1.This is my login page
+https://github.com/karthikeyaaddagada/lab-assignments-2/blob/master/documentation/login.PNG
+
+2. This is my registration page
