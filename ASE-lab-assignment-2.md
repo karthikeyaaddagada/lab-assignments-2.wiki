@@ -7,3 +7,7 @@ Welcome to the lab-assignments-2 wiki!
 2. This is my registration page
 
 ![](https://github.com/karthikeyaaddagada/lab-assignments-2/blob/master/documentation/registration.PNG)
+
+3. This is my weather
+
+![](https://github.com/karthikeyaaddagada/lab-assignments-2/blob/master/documentation/map.PNG)
